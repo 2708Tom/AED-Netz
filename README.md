@@ -204,3 +204,9 @@ python werkzeug/aed_netz.py regionen/duesseldorf
 | `regionen/<ort>/` | Eingaben, `zwischenstand/` mit allen Abfragen, `ergebnisse/` |
 | `regionen/vorlage/` | leere Vorlage für eine neue Region |
 | `daten_bund/` | Zensus-Datei |
+
+## Lizenz
+
+Eigene Inhalte dieses Repositorys (Code, Texte, Bilder und Karten): © 2026 Tom Thum, veröffentlicht unter [Creative Commons Namensnennung 4.0 International (CC BY 4.0)](LICENSE). Weiterverwenden, verändern und weitergeben ist erlaubt, auch kommerziell, mit Nennung des Urhebers, einem Link zur Lizenz und dem Hinweis, ob etwas verändert wurde.
+
+Die Daten gehören ihren Quellen und stehen unter deren eigenen Lizenzen (siehe [Daten und Quellen](#daten-und-quellen)).
