@@ -1,0 +1,239 @@
+﻿aed_id;name;lon;lat;quelle;oeffentlich;werktag;nacht;in_app;grundlage
+1;Säule Verkehrsinsel;6.734947;51.301504;DEFI-Map + OSM;1;1.0;1.0;1;App-Erhebung
+2;Volkardeyer Weg 5 (Lichtenbroich);6.795631;51.281829;DEFI-Map + OSM + Herzsicher;1;1.0;1.0;1;App-Stichprobe
+3;MHD Düsseldorf;6.822992;51.262937;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+4;Defibtech;6.759685;51.237063;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+5;Geotech Infoservices Deutschland GmbH;6.754193;51.214038;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten der Einrichtung
+6;Technoplast Produktion;6.712896;51.240298;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+7;Lipocenter Düsseldorf;6.776773;51.220354;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+8;Rechtsanwaltskammer Düsseldorf;6.776558;51.235042;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+9;Rechtsanwaltskammer Düsseldorf;6.777462;51.234449;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+10;Düsseldorf Arcaden;6.776085;51.208765;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+11;Stadtteilbücherei Bilk;6.775913;51.209331;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten der Einrichtung
+12;Bezirkssozialdienst;6.809832;51.261769;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+13;Tigges Elektrotechnik;6.856018;51.236255;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+14;Visser & Van Baars GmbH;6.782322;51.227987;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+15;Holmes Place;6.735333;51.245677;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten der Einrichtung
+16;Kölner Landstraße 203-217 (Wersten);6.819086;51.186638;DEFI-Map + OSM + Herzsicher;1;1.0;1.0;1;Open Data Herzsicher (Säule)
+17;Tennisgemeinschaft Lörick;6.735016;51.246521;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+18;Willi-Becker-Allee 7;6.795419;51.217755;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+19;Amt für soziale Sicherung und Integration;6.794747;51.218008;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+20;Amt für soziale Sicherung und Integration;6.794513;51.217822;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+21;Pflegebüro;6.794576;51.217897;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+22;novarea;6.803337;51.220715;DEFI-Map + Stadt;1;1.0;0.0;1;App-Stichprobe
+23;Moskauer Straße 27;6.803022;51.221017;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+24;Friedrich-Ebert-Straße/Konrad Adenauer Platz (Innenstadt);6.792011;51.220569;DEFI-Map + OSM + Herzsicher;1;1.0;1.0;1;App-Stichprobe
+25;Rösterei Vier;6.772363;51.225965;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten der Einrichtung
+26;GASt Stadt/Polizei;6.770827;51.226346;DEFI-Map;1;0.0;0.0;1;Öffnungszeiten der Einrichtung
+27;;6.771226;51.226598;DEFI-Map;1;1.0;0.0;1;Gebäudetyp
+28;Ufer 8;6.770703;51.226075;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+29;Dezernat 06;6.771782;51.227443;DEFI-Map + Stadt;1;1.0;0.0;1;App-Stichprobe
+30;Burgplatz 2;6.771779;51.227289;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+31;Ordnungsamt Düsseldorf;6.794865;51.222708;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+32;Fernbusbahnhof Düsseldorf;6.795284;51.222633;DEFI-Map;1;1.0;1.0;1;App-Prüfung
+33;Schifffahrtsmuseum;6.771116;51.227348;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+34;Stadtmuseum;6.770086;51.222303;DEFI-Map + Stadt;1;1.0;0.0;1;App-Stichprobe
+35;Eissport Kasper;6.801909;51.242152;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten (Adresssuche)
+36;Tonhalle/Ehrenhof;6.7738;51.231643;DEFI-Map;1;0.0;0.0;1;App-Stichprobe
+37;Bürgerbüro Gerresheim;6.861163;51.236919;DEFI-Map + Stadt;1;1.0;0.0;1;App-Stichprobe
+38;Erkrather Straße 349;6.823305;51.213214;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+39;Bezirkssozialdienst;6.817155;51.231047;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+40;Bücherei Flingern;6.814405;51.228227;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+41;Amt für Gebäudemanagement Landeshauptstadt Düsseldorf;6.775016;51.213643;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+42;Heinrich-Herz-Berufskolleg;6.790607;51.206263;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+43;LVR-Zentrum für Medien und Bildung;6.796294;51.218994;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+44;;6.899872;51.144211;DEFI-Map;1;;;1;unklar
+45;Albrecht-Dürer-Berufskolleg;6.878824;51.16444;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+46;Stadtbücherei Benrath;6.872137;51.158738;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+47;Elly-Knapp-Schule;6.809828;51.200877;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+48;Elly-Heuss-Knapp-Schule;6.809514;51.199922;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+49;;6.797245;51.215754;DEFI-Map;1;;;1;unklar
+50;Zollstraße (Altstadt);6.770671;51.225514;DEFI-Map + OSM + Herzsicher;1;1.0;1.0;1;Open Data Herzsicher (Säule)
+51;Tagespflege;6.718082;51.243514;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+52;Düsseldorf Hbf;6.793563;51.220163;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+53;ibis Hotel Düsseldorf Hbf;6.79301;51.220448;DEFI-Map + OSM;1;1.0;1.0;1;Typ der Einrichtung
+54;Rheinbahn KundenCenter Hauptbahnhof;6.792275;51.22102;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten der Einrichtung
+55;Cecilien-Gymnasium;6.749067;51.238325;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+56;Cecilien-Gymnasium;6.749013;51.238309;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+57;Autohaus Moll;6.74015;51.241766;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten der Einrichtung
+58;Deutsche Postcode Lotterie;6.78186;51.224918;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+59;RP;6.696528;51.232368;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+60;REWE To Go;6.786274;51.227187;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten der Einrichtung
+61;Faßbender Tender;6.725485;51.237737;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+62;;6.739464;51.241858;DEFI-Map;1;1.0;0.0;1;Gebäudetyp
+63;;6.793469;51.222676;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+64;Polizei;6.713733;51.230013;DEFI-Map;1;1.0;1.0;1;App-Prüfung
+65;Amani;6.735777;51.243638;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten der Einrichtung
+66;IT-NRW;6.714115;51.231206;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+67;voco Düsseldorf Seestern;6.737513;51.24064;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+68;Düsseldorf herzsicher;6.786422;51.227234;DEFI-Map + OSM + Herzsicher;1;1.0;1.0;1;Open Data Herzsicher (Säule)
+69;Me and All Hotel Dusseldorf Oberkassel;6.74419;51.233762;DEFI-Map;1;1.0;1.0;1;Öffnungszeiten der Einrichtung
+70;Licht und Wohnen;6.773975;51.222084;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+71;Getrudisplatz Bürgerbüro (Eller);6.837772;51.201301;DEFI-Map + OSM + Herzsicher;1;1.0;1.0;1;Open Data Herzsicher (Säule)
+72;Goethe-Museum;6.787621;51.230926;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+73;Erkrather Straße 1-3;6.797744;51.223742;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+74;Kämmerei;6.786416;51.202231;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+75;Bürogebäude;6.786402;51.202254;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+76;Bürogebäude;6.78576;51.202543;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+77;Bürogebäude;6.789862;51.201198;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+78;Bürogebäude;6.786403;51.202251;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+79;TVG 1;6.785581;51.203492;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+80;;6.770747;51.19413;DEFI-Map;1;0.0;0.0;1;App-Stichprobe
+81;Bürgerhaus Bilk;6.780992;51.198658;DEFI-Map + OSM + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+82;Bezirksregierung Düsseldorf;6.768916;51.254204;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+83;Franz-Jürgens-Berufskollegschule;6.787153;51.210312;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+84;;6.767817;51.206111;DEFI-Map;1;;;1;unklar
+85;;6.778731;51.204375;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+86;Haartrend;6.813674;51.228207;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+87;Gesundheitsamt;6.802341;51.217963;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+88;Apollo Varieté Theater;6.765833;51.219512;DEFI-Map;1;1.0;0.0;1;Gebäudetyp
+89;Finanzamt Düsseldorf-Mitte/-Süd/Mettmann;6.804586;51.219358;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten (Adresssuche)
+90;Bücherei Derendorf;6.78234;51.239132;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+91;Ärztekammer Nordrhein;6.764736;51.251509;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+92;Hochschulsport Düsseldorf e.V.;6.800663;51.191489;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+93;HHU Universität;6.793862;51.190815;DEFI-Map + OSM;1;1.0;0.0;1;App-Prüfung
+94;Fachbibliothek Rechtswissenschaft;6.796789;51.189144;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+95;;6.766443;51.216715;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+96;Gemeindebüro Eller;6.837435;51.200795;DEFI-Map + Stadt;1;1.0;0.0;1;App-Stichprobe
+97;Lore-Lorentz-Schule;6.84687;51.196885;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+98;Robert Schumann Hochschule Düsseldorf;6.772512;51.242508;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+99;Hochschule Düsseldorf (Campus Golzheim);6.770553;51.250162;DEFI-Map + OSM;1;1.0;0.0;1;App-Stichprobe
+100;Therapiezentrum Carlo Tabacci;6.754063;51.312966;DEFI-Map;1;1.0;0.0;1;App-Erhebung
+101;Kosaido International Golf Club Düsseldorf;6.924219;51.254691;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+102;AED Defilibrator;6.907732;51.257742;DEFI-Map + OSM + Herzsicher;1;1.0;1.0;1;Open Data Herzsicher (Säule)
+103;Clees Unternehmensgruppe;6.882136;51.258907;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+104;Nikon;6.794053;51.288893;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+105;Nikon;6.794016;51.28887;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+106;EUREF-Campus;6.789093;51.291158;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+107;EUREF-Campus;6.789724;51.291877;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+108;;6.7899;51.291372;DEFI-Map;1;1.0;0.0;1;Gebäudetyp
+109;;6.789429;51.291824;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+110;;6.789334;51.291395;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+111;;6.789304;51.291332;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+112;EUREF-Campus;6.789465;51.291137;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+113;SkyTrain;6.767081;51.279542;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+114;SkyTrain;6.766665;51.279274;DEFI-Map + OSM;1;1.0;1.0;1;Typ der Einrichtung
+115;Main Terminal;6.765583;51.278894;DEFI-Map + OSM;1;1.0;1.0;1;App-Stichprobe
+116;SkyTrain;6.766063;51.278782;DEFI-Map;1;1.0;1.0;1;App-Stichprobe
+117;Main Terminal;6.764938;51.278062;DEFI-Map + OSM;1;1.0;1.0;1;Typ der Einrichtung
+118;SkyTrain;6.766004;51.277514;DEFI-Map;1;1.0;1.0;1;App-Stichprobe
+119;Düsseldorf Airport;6.767467;51.27973;DEFI-Map;1;1.0;1.0;1;App-Stichprobe
+120;Düsseldorf Airport;6.767436;51.279653;DEFI-Map;1;1.0;1.0;1;App-Stichprobe
+121;SkyTrain;6.767144;51.279482;DEFI-Map;1;1.0;1.0;1;App-Stichprobe
+122;SkyTrain;6.76621;51.278977;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+123;SkyTrain;6.76639;51.277246;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+124;SkyTrain;6.765895;51.277905;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+125;Flughafen Bahnhof;6.786313;51.29157;DEFI-Map + OSM;1;1.0;1.0;1;App-Prüfung
+126;Düsseldorf Airport;6.766391;51.281095;DEFI-Map;1;1.0;1.0;1;App-Stichprobe
+127;Düsseldorf Airport;6.766516;51.281177;DEFI-Map + OSM;1;1.0;1.0;1;App-Stichprobe
+128;Düsseldorf Airport;6.763553;51.279675;DEFI-Map + OSM;1;1.0;1.0;1;Typ der Einrichtung
+129;Düsseldorf Airport;6.76407;51.279652;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+130;Düsseldorf Airport;6.763889;51.280059;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+131;Main Terminal;6.764226;51.277408;DEFI-Map;1;1.0;1.0;1;App-Stichprobe
+132;Main Terminal;6.76478;51.277375;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+133;Gerricusstift;6.863304;51.237721;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+134;Basilika St. Margareta;6.862548;51.237158;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+135;Basilika St. Margareta;6.86291;51.237309;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+136;;6.857093;51.243786;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+137;Auskunft;6.815614;51.220641;DEFI-Map + Stadt;1;1.0;0.0;1;App-Stichprobe
+138;Holmes Place;6.812166;51.196637;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung
+139;Schloss Benrath;6.870595;51.160953;DEFI-Map;1;1.0;0.0;1;Typ der Einrichtung (Adresssuche)
+140;Museum für Europäische Gartenkunst;6.871574;51.161648;DEFI-Map;1;1.0;0.0;1;Öffnungszeiten der Einrichtung
+141;Museum für Naturkunde;6.869397;51.161638;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+142;Schlosscafé Benrath;6.872208;51.161966;DEFI-Map;1;1.0;0.0;1;App-Stichprobe
+143;Bücherei Eller;6.838819;51.200516;DEFI-Map + Stadt;1;1.0;0.0;1;Liste Stadtverwaltung
+144;Düsseldorf Airport;6.748801;51.275204;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+145;Düsseldorf Airport;6.743236;51.285896;DEFI-Map;1;1.0;1.0;1;Typ der Einrichtung
+146;Feuerwache Nord;6.764481;51.294125;DEFI-Map;1;1.0;1.0;1;App-Stichprobe
+147;Unfallkasse NRW;6.805193;51.219565;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+148;Unfallkasse NRW;6.805058;51.219659;DEFI-Map;1;1.0;0.0;1;App-Prüfung
+149;ZIAG Immobilien AG;6.7764535;51.2479236;OSM;0;0.0;0.0;0;Angaben am OSM-AED (nicht öffentlich)
+150;;6.7780906;51.2275749;OSM;1;;;0;unklar
+151;;6.7975813;51.1886664;OSM;1;1.0;0.0;0;Gebäudetyp
+152;Universitäts- und Landesbibliothek Düsseldorf (24.41);6.7948106;51.1885462;OSM;1;1.0;0.0;0;Angaben am OSM-AED
+153;;6.7980936;51.1868575;OSM;1;;;0;unklar
+154;Sky Barrister;6.770981;51.2470092;OSM;1;1.0;0.0;0;Gebäudetyp
+155;Defibrillator im Untergeschoss 3;6.7767641;51.2253982;OSM + Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+156;Lorettostraße (Unterbilk);6.765926;51.2139736;OSM + Herzsicher;1;1.0;1.0;0;Open Data Herzsicher (Säule)
+157;Landesamt für Besoldung und Versorgung NRW;6.7763375;51.2532756;OSM;1;1.0;0.0;0;Öffnungszeiten der Einrichtung
+158;Oebel;6.8004339;51.2386337;OSM;1;1.0;0.0;0;Öffnungszeiten der Einrichtung
+159;Transdev Kundencenter Düsseldorf Flughafen;6.7859244;51.2917723;OSM;1;1.0;0.0;0;Angaben am OSM-AED
+160;Verbundbibliothek Naturwissenschaften (25.22);6.7967739;51.187769;OSM;1;1.0;0.0;0;Öffnungszeiten der Einrichtung
+161;Düsseldorf Airport;6.7666629;51.2820247;OSM;1;1.0;1.0;0;Typ der Einrichtung
+162;Autohaus Adelbert Moll GmbH & Co. KG;6.7441316;51.2761339;OSM;0;0.0;0.0;0;Angaben am OSM-AED (nicht öffentlich)
+163;;6.8086155;51.2066696;OSM;1;;;0;unklar
+164;Zentralbibliothek im KAP1;6.7930591;51.2220342;OSM;1;1.0;0.0;0;Öffnungszeiten der Einrichtung
+165;Düsseldorf Hbf;6.7943256;51.2196584;OSM;1;1.0;1.0;0;Typ der Einrichtung
+166;Action;6.773435;51.2037612;OSM;1;1.0;0.0;0;Öffnungszeiten der Einrichtung
+167;Julius Schulte Söhne GmbH & Co. KG;6.7821242;51.2046298;OSM;1;1.0;0.0;0;Typ der Einrichtung
+168;;6.8286884;51.2504176;OSM;0;0.0;0.0;0;Angaben am OSM-AED (nicht öffentlich)
+169;Büsch;6.7831568;51.2191685;OSM;1;1.0;0.0;0;Typ der Einrichtung
+170;Museum Kunstpalast;6.7732336;51.2350427;OSM;1;1.0;0.0;0;Öffnungszeiten der Einrichtung
+171;Café Südpark;6.8028015;51.1976796;OSM;1;1.0;0.0;0;Öffnungszeiten der Einrichtung
+172;;6.8230372;51.1949017;OSM;1;;0.0;0;unklar
+173;Rheinbad Düsseldorf;6.7329207;51.2649144;OSM;1;1.0;0.0;0;Öffnungszeiten der Einrichtung
+174;Düsseldorf Hbf;6.7926391;51.2201411;OSM;1;1.0;0.0;0;Angaben am OSM-AED
+175;;6.7459203;51.2593462;OSM;1;;;0;unklar
+176;;6.8198201;51.2124838;OSM;0;0.0;0.0;0;Angaben am OSM-AED (nicht öffentlich)
+177;;6.8202391;51.2121586;OSM;0;0.0;0.0;0;Angaben am OSM-AED (nicht öffentlich)
+178;;6.7384571;51.2614549;OSM;1;;;0;unklar
+179;ÖRAG Rechtsschutzversicherung AG;6.7249336;51.2406804;OSM;1;1.0;0.0;0;Typ der Einrichtung
+180;ÖRAG Rechtsschutzversicherungs-AG;6.7246219;51.2400949;OSM;1;1.0;0.0;0;Typ der Einrichtung
+181;Kindertagesstätte Vorstadtkrokodile;6.8205901;51.2388968;OSM;1;1.0;0.0;0;Angaben am OSM-AED
+182;Strandbad Lörick;6.7406153;51.2484001;OSM;1;1.0;0.0;0;Typ der Einrichtung
+183;Dr. Thompson's Bar & Grill;6.8163949;51.219448;OSM;1;;0.0;0;unklar
+184;CCD Ost;6.7472728;51.2602209;OSM;1;1.0;0.0;0;Typ der Einrichtung
+185;Novotel;6.7845847;51.2830917;OSM;1;1.0;1.0;0;Typ der Einrichtung
+186;Info-Line-Düsseldorf | Zentralbibliothek;6.7961468;51.2185122;OSM + Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+187;Hochschule Düsseldorf (Campus Golzheim);6.7704351;51.2501167;OSM;1;1.0;0.0;0;Typ der Einrichtung
+188;;6.7717146;51.2411548;OSM;1;1.0;0.0;0;Angaben am OSM-AED
+189;Bonner Straße 5 (Holthausen);6.833013;51.175657;Herzsicher;1;1.0;1.0;0;Open Data Herzsicher (Säule)
+190;Kaiserswerther Markt 34 (Kaiserswerth);6.736878;51.301453;Herzsicher;1;1.0;1.0;0;Open Data Herzsicher (Säule)
+191;Friedrichstraße 152 (Friedrichstadt);6.777309;51.208713;Herzsicher;1;1.0;1.0;0;Open Data Herzsicher (Säule)
+192;Dep. Lore-Lorenz-Schule;6.84809;51.197241;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+193;Lore-Lorenz-Schule;6.846693;51.197431;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+194;Städt. Lessing-Berufskolleg;6.796622;51.216015;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+195;Akademiestraße 2;6.771513;51.224731;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+196;Dep. Elly-Heus-Knapp-Schule;6.75981;51.198219;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+197;Dep. Franz-Jürgens-Berufskolleg;6.792244;51.206354;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+198;Gesundheitsamt;6.802064;51.21842;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+199;Flurstraße 45;6.815108;51.228737;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+200;Stadtteilbücherrei Derendorf;6.782899;51.239939;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+201;Bürgerbüro Garath | Freizeitstätte Garath;6.898737;51.144291;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+202;Stadtteilbücherrei Gerresheim;6.861065;51.234173;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+203;Dep. Heinrich-Herz-Berufskolleg;6.809492;51.21247;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+204;Eisstadion;6.802257;51.241411;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+205;Dep. Leo-Statz-Berufskolleg;6.781455;51.212482;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+206;Bürogebäude;6.785946;51.20423;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+207;Berufskolleg Bachstraß;6.76554;51.208185;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+208;Dep. Elly-Heuss-Knapp-Schule;6.810376;51.200184;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+209;Schneider-Wibbel-Gasse 4;6.77339;51.225909;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+210;Pförtner;6.77151;51.225981;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+211;Dep. Berufskolleg Bachstraße;6.76688;51.205936;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+212;Bücherei Oberkassel;6.753541;51.231132;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+213;Elly-Heuss-Knapp-Schule;6.810617;51.201133;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+214;Leo-Statz-Berufskolleg;6.767898;51.212718;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+215;"Walter-Eucken-Berufskolleg; Max-Weber-Berufskolleg";6.778243;51.203661;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+216;Stadtdruckerei;6.788212;51.206233;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+217;Dep. Albrecht-Dürer-Schule;6.718541;51.230653;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+218;Merowingerplatz 1;6.777345;51.197933;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+219;Büro Kapelle;6.77199;51.253987;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+220;Amt 50/4;6.80064;51.25729;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+221;Willi-Becker-Allee 10;6.795294;51.218337;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+222;Georg-Büchner-Gymnasium;6.761378;51.253524;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+223;Marie-Curie-Gymnasium;6.862485;51.238453;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+224;Amt 66, Rheinbahn;6.776511;51.225932;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+225;Grundsicherung Süd;6.838896;51.168589;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+226;Amt für Verbraucherschutz;6.780158;51.256993;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+227;Brinckmannstraße 5;6.786736;51.203282;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+228;Schreinerei des Schauspielhauses;6.795818;51.222943;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+229;Deutsche Oper;6.777327;51.227423;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+230;Tonhalle;6.772548;51.232368;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+231;Bilker Arcaden;6.775282;51.209549;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+232;Förder Schule Franz- Marc;6.842776;51.229772;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+233;Auf dem Draap 17;6.741293;51.190767;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+234;Aquazoo;6.749897;51.256487;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+235;Brinckmannstraße 7;6.787144;51.202543;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+236;Kasernenstraße 6;6.775794;51.224767;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+237;Rathaus Benrath;6.864895;51.163805;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung
+238;Kulturdezernat;6.754247;51.214588;Stadt;1;1.0;0.0;0;Liste Stadtverwaltung

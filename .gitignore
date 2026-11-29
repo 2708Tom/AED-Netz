@@ -1,0 +1,10 @@
+ors_schluessel.txt
+daten_bund/*
+!daten_bund/LIESMICH.md
+regionen/*
+!regionen/duesseldorf/
+!regionen/vorlage/
+regionen/*/zwischenstand/
+__pycache__/
+.DS_Store
+.venv/

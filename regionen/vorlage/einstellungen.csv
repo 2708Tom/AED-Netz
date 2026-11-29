@@ -1,0 +1,34 @@
+﻿bereich;parameter;wert;einheit;beschreibung;quelle
+Gebiet;name;Musterstadt;;Name der Region in Berichten;
+Gebiet;gemeindeschluessel;;;Amtlicher Gemeindeschlüssel (Gemeinde 8 Stellen, Kreis 5 Stellen). Nur nötig, wenn gebiet.geojson fehlt;Destatis
+Gebiet;stadtteile_namensfeld;name;;Feld mit dem Namen in stadtteile.geojson (nur wenn die Datei vorhanden ist);
+Rettungsdienst;sonderrechtsfaktor;1,25;;Fahrzeit mit Sonderrechten = Navigationszeit ÷ Faktor;an den eigenen Bedarfsplan anpassen (Düsseldorf: 1,25)
+Rettungsdienst;dispo;2,0;min;Notrufannahme, Disposition und Ausrücken. Helfende starten zur selben Zeit;eigener Bedarfsplan (Wert aus Düsseldorf), Abschn. 5.2.1
+Rettungsdienst;zugang;1,6;min;Weg vom Fahrzeug zum Patienten, für Rettungsdienst und Helfende gleich;Morrison et al. 2005
+Rettungsdienst;hilfsfrist_anfahrt;6;min;Anfahrt innerhalb der Hilfsfrist (Hilfsfrist = dispo + Anfahrt);eigener Bedarfsplan (Wert aus Düsseldorf), Abschn. 5.2.1
+Rettungsdienst;ziel_anteil;0,9;;Planungsziel: Anteil der Einsätze mit Anfahrt innerhalb der Hilfsfrist;eigener Bedarfsplan (Wert aus Düsseldorf)
+Helfende;entnahme;30;s;AED aus Kasten oder Säule nehmen;Telec et al. 2018
+Helfende;v_fuss;1,8;m/s;Gehgeschwindigkeit, hin und mit AED zurück;Jonsson et al. 2020
+Helfende;v_rad;4,17;m/s;Radfahren, 15 km/h;Schuhmacher et al. 2025
+Helfende;ruestzeit_auto;120;s;Zum Auto gehen, losfahren und am Ziel parken. Auto ohne Sonderrechtsfaktor;Annahme
+Helfende;umweg;1,3;;Weg = Luftlinie × Umwegfaktor (Regel für die Leitstelle, Prüttingkreise);Prütting 2016, § 12 Rn. 21
+Teil 3;saeulen;10;Anzahl;Neue rund um die Uhr zugängliche AED-Säulen je Variante;
+Kennziffer;schockbar;0,225;;Anteil schockbarer Rhythmus;Deutsches Reanimationsregister 2024, Tab. 9
+Kennziffer;reanimationen;64,2;je 100.000 EW;Reanimationen je 100.000 Einwohner und Jahr;Deutsches Reanimationsregister 2024
+Kennziffer;anteil_unter60;0,233;;Anteil der Reanimationen unter 60 Jahren;Deutsches Reanimationsregister 2024, Tab. 3
+Kennziffer;anteil_60;0,219;;Anteil 60 bis 69 Jahre;Deutsches Reanimationsregister 2024, Tab. 3
+Kennziffer;anteil_70;0,226;;Anteil 70 bis 79 Jahre;Deutsches Reanimationsregister 2024, Tab. 3
+Kennziffer;anteil_80;0,322;;Anteil ab 80 Jahren;Deutsches Reanimationsregister 2024, Tab. 3
+Kennziffer;bund_unter60;58279612;EW;Einwohner Deutschland unter 60;Zensus 2022, Tabelle 1000A-1001
+Kennziffer;bund_60;11059795;EW;Einwohner Deutschland 60 bis 69;Zensus 2022, Tabelle 1000A-1001
+Kennziffer;bund_70;7338960;EW;Einwohner Deutschland 70 bis 79;Zensus 2022, Tabelle 1000A-1001
+Kennziffer;bund_80;6041171;EW;Einwohner Deutschland ab 80;Zensus 2022, Tabelle 1000A-1001
+Kennziffer;bund_gesamt;82719540;EW;Einwohner Deutschland;Zensus 2022, Tabelle 1000A-1001
+Kennziffer;s0;0,70;;Überleben bei sofortigem Schock;Stockholm, zit. in Jerjen 2025 (Annahme)
+Kennziffer;laien;0,52;;Anteil mit Laienreanimation;Deutsches Reanimationsregister 2024, Tab. 6
+Kennziffer;r_mit;0,035;je min;Abnahme des Überlebens je Minute mit Laienreanimation;Telec 2018 nach Larsen 1993 und Valenzuela 1997
+Kennziffer;r_ohne;0,11;je min;Abnahme des Überlebens je Minute ohne Laienreanimation;Telec 2018 nach Larsen 1993 und Valenzuela 1997
+Kennziffer;t_notruf;1,0;min;Zusammenbruch bis Notruf;Annahme
+Kennziffer;t_defi;1,0;min;Ankunft am Patienten bis zum ersten Schock;Annahme
+Kennziffer;abstand_helfer;100;m;Luftlinie Helfer bis AED;Annahme
+Kennziffer;anteil_werktag;0,39;;Anteil der Stillstände werktags tagsüber;Sun et al. 2016
