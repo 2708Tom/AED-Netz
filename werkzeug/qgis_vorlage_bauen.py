@@ -102,7 +102,7 @@ teil3 = [saeulen("A", "star", "#dc143c"), saeulen("B", "diamond", "#7b3294"), ze
 
 # Kennziffer
 rkz = ebene("stadtteile.gpkg", "Risikokennziffer je Stadtteil")
-farben = [("gering", "#1a9850"), ("mäßig", "#a6d96a"), ("mittel", "#fee08b"), ("erhöht", "#f46d43"), ("hoch", "#a50026")]
+farben = [("gering", "#dce5de"), ("mäßig", "#f2c14e"), ("mittel", "#e8862e"), ("erhöht", "#c00009"), ("hoch", "#7a0006")]   # DIN EN ISO 22324
 rkz.setRenderer(QgsCategorizedSymbolRenderer("rkz_stufe", [QgsRendererCategory(k, flaeche(f, "#ffffff"), k) for k, f in farben]))
 rkz.setOpacity(0.8)
 zeit = ebene("zellen.gpkg", "Zeit bis zur Defibrillation", '"ew" > 0')

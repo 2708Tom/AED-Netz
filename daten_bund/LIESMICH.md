@@ -1,9 +1,10 @@
 # Bundesweite Daten
 
-Hier liegt die Zensus-Datei, die für jede Region gebraucht wird. Sie ist zu groß für das Repo und wird einmal von Hand geladen:
+Hier liegt die Zensus-Datei, die für jede Region gebraucht wird. Das Programm lädt sie beim ersten Start selbst herunter (37 MB).
 
-1. [zensus2022.de](https://www.zensus2022.de) öffnen, *Ergebnisse* → *Gitterzellen* (Download Gitterzellen).
-2. Den Datensatz **„Alter in 10er-Jahresgruppen“** als ZIP herunterladen (etwa 37 MB).
-3. Die ZIP-Datei unverändert in diesen Ordner legen. Der Name muss `Alter_in_10er-Jahresgruppen` enthalten.
+Falls das nicht klappt, von Hand:
 
-Die Datei enthält für jede 100-m-Zelle die Einwohner insgesamt und nach Altersgruppen. Lizenz: Datenlizenz Deutschland – Namensnennung – Version 2.0, © Statistische Ämter des Bundes und der Länder.
+1. [Alter_in_10er-Jahresgruppen.zip](https://www.destatis.de/static/DE/zensus/gitterdaten/Alter_in_10er-Jahresgruppen.zip) herunterladen (Zensus 2022, Gitterzellen, Statistisches Bundesamt).
+2. Die ZIP-Datei unverändert in diesen Ordner legen.
+
+Die Datei enthält für jede bewohnte 100-m-Zelle in Deutschland die Einwohner insgesamt und nach Altersgruppen. Lizenz: Datenlizenz Deutschland – Namensnennung – Version 2.0, © Statistische Ämter des Bundes und der Länder.

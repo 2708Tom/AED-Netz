@@ -95,9 +95,12 @@ def main_start():
     while True:
         try: G.zensus_datei(); break
         except FileNotFoundError as e:
+            if ja("\nDie Einwohnerdaten des Zensus 2022 fehlen noch (einmalig, 37 MB). Jetzt herunterladen?"):
+                try: G.zensus_laden(); continue
+                except Exception as f: print(f"  Herunterladen ging nicht ({f}).")
             print(f"\n{e}"); frage("  Wenn die Datei liegt, Enter drücken. ")
     if not G.ORS().key:
-        k = frage("\nSchlüssel für openrouteservice (kostenlos auf openrouteservice.org, Abschnitt „API Keys“): ")
+        k = frage("\nSchlüssel für openrouteservice (kostenlos unter account.heigit.org, dort „API Keys“): ")
         (G.WURZEL / "ors_schluessel.txt").write_text(k + "\n")
     print(f"\nAlles da. Die Werte stehen in {ordner.relative_to(G.WURZEL)}/einstellungen.csv und lassen sich dort ändern.\n")
     main(ordner)

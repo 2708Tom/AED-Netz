@@ -177,8 +177,21 @@ def lies_punkte(datei, frage=input):
 def zensus_datei():
     for d in [WURZEL / "daten_bund", WURZEL]:
         for f in d.glob("*Alter_in_10er-Jahresgruppen*.zip"): return f
-    raise FileNotFoundError("Zensus-Datei fehlt: „Alter in 10er-Jahresgruppen“ (100-m-Gitter, ZIP) von zensus2022.de "
-                            "herunterladen und in den Ordner daten_bund/ legen (siehe daten_bund/LIESMICH.md).")
+    raise FileNotFoundError(f"Zensus-Datei fehlt: {ZENSUS_URL} herunterladen und in den Ordner daten_bund/ legen.")
+
+
+ZENSUS_URL = "https://www.destatis.de/static/DE/zensus/gitterdaten/Alter_in_10er-Jahresgruppen.zip"
+
+
+def zensus_laden():
+    """Lädt die Zensus-Datei (Alter in 10er-Jahresgruppen, 100-m-Gitter) nach daten_bund/."""
+    ziel = WURZEL / "daten_bund" / "Alter_in_10er-Jahresgruppen.zip"; tmp = ziel.with_suffix(".teil")
+    with requests.get(ZENSUS_URL, headers={"User-Agent": "Mozilla/5.0"}, stream=True, timeout=60) as r:
+        r.raise_for_status(); n = 0
+        with open(tmp, "wb") as f:
+            for block in r.iter_content(1 << 20):
+                f.write(block); n += len(block); print(f"\r  {n >> 20} MB geladen …", end="", flush=True)
+    tmp.rename(ziel); print(" fertig.")
 
 
 def zellen(flaeche, zw):
