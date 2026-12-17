@@ -182,7 +182,7 @@ Zwei Dateien machen das Ergebnis genauer, wenn man sie in den Ordner der Region 
 
 ## Herkunft
 
-Entstanden in der Projektarbeit „Wen schützt das öffentliche AED-Netz Düsseldorfs?“ im Bachelorstudiengang Rettungsingenieurwesen, Institut für Rettungsingenieurwesen und Gefahrenabwehr, Technische Hochschule Köln, 2026. Betreuung: Moritz Schneider (DLR), Modulverantwortung: Prof. Mudimu.
+Entstanden in der Projektarbeit „Wen schützt das öffentliche AED-Netz Düsseldorfs?“ im Bachelorstudiengang Rettungsingenieurwesen, Institut für Rettungsingenieurwesen und Gefahrenabwehr, Technische Hochschule Köln, 2026.
 
 ## Daten und Quellen
 
